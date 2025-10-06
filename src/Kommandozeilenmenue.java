@@ -15,6 +15,7 @@ public class Kommandozeilenmenue {
         System.out.println("3) exit");
     }
 
+
     public void start() {
         String s = "-";
         while (!s.equals("3")) {
