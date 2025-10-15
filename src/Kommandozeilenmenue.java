@@ -1,9 +1,10 @@
+import java.util.ArrayList;
 import java.util.Scanner;
 
 public class Kommandozeilenmenue {
 
     Scanner scan;
-
+    private ArrayList<Artikel> formatListe;
 
     public Kommandozeilenmenue() {
         this.scan = new Scanner(System.in);
@@ -30,7 +31,7 @@ public class Kommandozeilenmenue {
                 case "3":
                     throw new IllegalArgumentException();
                 default:
-                    this.fehler();
+                    this.standardFormat();
                     break;
             }
         scan.close();
@@ -38,17 +39,20 @@ public class Kommandozeilenmenue {
 
     public void JSONExport()
     {
-        System.out.println("AUSGABE");
+        JSON json = new JSON();
+        json.export(formatListe);
     }
 
     public void CSVExport()
     {
-        System.out.println("RECHNEN 1+1 = 2");
+        CSV csv = new CSV();
+        csv.export(formatListe);
     }
 
-    public void fehler()
+    public void standardFormat()
     {
-        System.out.println("Ungültige Auwahl, bitte 1,2 oder 3 eingeben");
+        CSV csv = new CSV();
+        csv.export(formatListe);
     }
 
 }
