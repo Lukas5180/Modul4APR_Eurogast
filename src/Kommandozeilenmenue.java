@@ -17,19 +17,15 @@ public class Kommandozeilenmenue {
         System.out.print("Ihre Auswahl: ");
     }
 
-
     public void start() {
-        String s = "-";
-        while (!s.equals("3")) {
             menueAnzeigen();
-            s = scan.nextLine();
-            switch(s)
-            {
+            String eingabe = scan.nextLine();
+            switch(eingabe) {
                 case "1":
-                    this.ausgabe();
+                    this.JSONExport();
                     break;
                 case "2":
-                    this.rechnen();
+                    this.CSVExport();
                     break;
                 case "3":
                     throw new IllegalArgumentException();
@@ -37,16 +33,15 @@ public class Kommandozeilenmenue {
                     this.fehler();
                     break;
             }
-        }
         scan.close();
     }
 
-    public void ausgabe()
+    public void JSONExport()
     {
         System.out.println("AUSGABE");
     }
 
-    public void rechnen()
+    public void CSVExport()
     {
         System.out.println("RECHNEN 1+1 = 2");
     }
