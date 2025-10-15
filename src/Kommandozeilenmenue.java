@@ -32,7 +32,7 @@ public class Kommandozeilenmenue {
                     this.rechnen();
                     break;
                 case "3":
-                    break;
+                    throw new IllegalArgumentException();
                 default:
                     this.fehler();
                     break;
@@ -53,7 +53,7 @@ public class Kommandozeilenmenue {
 
     public void fehler()
     {
-        System.out.println("Sie koennen nur 1,2 oder 3 eingeben!");
+        System.out.println("Ungültige Auwahl, bitte 1,2 oder 3 eingeben");
     }
 
 }
