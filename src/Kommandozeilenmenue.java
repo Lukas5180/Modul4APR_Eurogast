@@ -4,15 +4,17 @@ public class Kommandozeilenmenue {
 
     Scanner scan;
 
+
     public Kommandozeilenmenue() {
         this.scan = new Scanner(System.in);
     }
 
     public void menueAnzeigen() {
-        System.out.println("MENUE");
-        System.out.println("1) AUSGABE");
-        System.out.println("2) RECHNEN");
-        System.out.println("3) exit");
+        System.out.println("Welches Format wollen Sie?");
+        System.out.println("1) CSV-Ausgabe");
+        System.out.println("2) JSON-Ausgabe");
+        System.out.println("3) Abbrechen");
+        System.out.print("Ihre Auswahl: ");
     }
 
 
