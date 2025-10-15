@@ -4,10 +4,11 @@ import java.util.Scanner;
 public class Kommandozeilenmenue {
 
     Scanner scan;
-    private ArrayList<Artikel> formatListe;
+    private ArrayList<Artikel> artikelListe;
 
-    public Kommandozeilenmenue() {
+    public Kommandozeilenmenue(ArrayList<Artikel> artikelListe) {
         this.scan = new Scanner(System.in);
+        this.artikelListe = artikelListe;
     }
 
     public void menueAnzeigen() {
@@ -40,19 +41,19 @@ public class Kommandozeilenmenue {
     public void JSONExport()
     {
         JSON json = new JSON();
-        json.export(formatListe);
+        json.export(artikelListe);
     }
 
     public void CSVExport()
     {
         CSV csv = new CSV();
-        csv.export(formatListe);
+        csv.export(artikelListe);
     }
 
     public void standardFormat()
     {
         CSV csv = new CSV();
-        csv.export(formatListe);
+        csv.export(artikelListe);
     }
 
 }

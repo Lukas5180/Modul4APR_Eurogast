@@ -6,7 +6,9 @@ public class CSV implements Exporter {
     public void export(ArrayList<Artikel> exportliste) {
         System.out.println("Nummer;Bezeichnung;Einkaufspreis;Ablaufdatum;Kategorienummer");
         for (Artikel artikel : exportliste) {
-            System.out.println(artikel);
+            System.out.println(
+                    artikel.getNummer()+";" + artikel.getBezeichnung() + ";" +artikel.getEinkaufspreis() + ";" + artikel.getAblaufdatum() +";" + artikel.getKategorienummer()
+            );
         }
     }
 }
